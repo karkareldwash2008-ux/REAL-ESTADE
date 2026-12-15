@@ -1,0 +1,91 @@
+{
+  "units": [
+    {
+      "category": "project",
+      "project_number": "1212",
+      "project_type": "وحدة سكنية",
+      "system_type": "إيجار",
+      "area": "17",
+      "size": "170",
+      "distinction": "اول علوي بحري",
+      "cash_price": 1700000.0,
+      "client_status": "تشطيب سوبر لوكس",
+      "neighborhood": "1",
+      "installment_periods": 1
+    },
+    {
+      "category": "project",
+      "project_number": "255",
+      "project_type": "أرض فاضية",
+      "system_type": "تقسيط",
+      "area": "الحي 26",
+      "size": "200",
+      "distinction": "",
+      "cash_price": 2000000.0,
+      "client_status": "علي الخرسانة",
+      "neighborhood": "2",
+      "installment_periods": 6
+    },
+    {
+      "category": "project",
+      "project_number": "11",
+      "project_type": "وحدة سكنية",
+      "system_type": "تقسيط",
+      "area": "الحي 17",
+      "size": "170",
+      "distinction": "شرقي بحري",
+      "cash_price": 1700000.0,
+      "client_status": "تشطيب سوبر لوكس",
+      "neighborhood": "1",
+      "installment_periods": 7
+    }
+  ],
+  "clients": [
+    {
+      "name": "كريم",
+      "phone": "145858",
+      "budget": 20580.0,
+      "wanted_unit": "شقه في الاسباني",
+      "purchase_probability": 70,
+      "sales_name": "كريم",
+      "interest_status": "غير مهتم",
+      "payment_system": "تقسيط",
+      "meeting_done": true,
+      "not_interested_reason": "محتاج متابعه كل فتره",
+      "reason_notes": "العميل رخم",
+      "follow_up_date": "2026-12-09"
+    },
+    {
+      "name": "محمد",
+      "phone": "1879128716736",
+      "budget": 1700000.0,
+      "wanted_unit": "شقه في 17",
+      "purchase_probability": 90,
+      "sales_name": "kemo",
+      "interest_status": "مهتم",
+      "payment_system": "تقسيط",
+      "meeting_done": true,
+      "not_interested_reason": "لا ينطبق (مهتم)",
+      "reason_notes": "هكلمو يوم 20",
+      "follow_up_date": "2026-12-12"
+    }
+  ],
+  "sales_team": [
+    {
+      "name": "أحمد",
+      "phone": "01000000002"
+    },
+    {
+      "name": "سارة",
+      "phone": "01000000003"
+    },
+    {
+      "name": "kemo",
+      "phone": "01222222222"
+    },
+    {
+      "name": "مممححح",
+      "phone": "1728817972"
+    }
+  ]
+}
